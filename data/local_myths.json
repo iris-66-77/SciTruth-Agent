@@ -1,0 +1,50 @@
+[
+  {
+    "claim": "维生素C预防新冠",
+    "truth": false,
+    "explanation": "WHO明确表示无证据表明维生素C可以预防或治疗新冠肺炎",
+    "source": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019"
+  },
+  {
+    "claim": "5G传播病毒",
+    "truth": false,
+    "explanation": "无线电波不传播病毒，病毒通过飞沫和接触传播",
+    "source": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019"
+  },
+  {
+    "claim": "喝热水能杀死新冠病毒",
+    "truth": false,
+    "explanation": "热水无法杀死体内病毒，人体内部温度由体温调节系统控制",
+    "source": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019"
+  },
+  {
+    "claim": "口罩会导致缺氧",
+    "truth": false,
+    "explanation": "医用口罩透气性良好，正常佩戴不会导致缺氧",
+    "source": "https://www.cdc.gov/coronavirus"
+  },
+  {
+    "claim": "抗生素可以治疗新冠",
+    "truth": false,
+    "explanation": "抗生素只对细菌有效，对病毒无效",
+    "source": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019"
+  },
+  {
+    "claim": "新冠疫苗接种后仍会感染说明疫苗无效",
+    "truth": false,
+    "explanation": "疫苗可大幅降低重症和死亡风险，突破性感染属正常现象",
+    "source": "https://www.cdc.gov/coronavirus"
+  },
+  {
+    "claim": "新冠病毒是人造的",
+    "truth": false,
+    "explanation": "科学研究表明新冠病毒来源于自然，非人工合成",
+    "source": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019"
+  },
+  {
+    "claim": "紫外线灯可以对手部进行消毒",
+    "truth": false,
+    "explanation": "紫外线灯不可用于手部消毒，可能导致皮肤损伤",
+    "source": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019"
+  }
+]

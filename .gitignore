@@ -1,0 +1,33 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+*.db
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# IDE
+.codebuddy/
+.workbuddy/
+-skills/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+.uploads/
+.trae-html-share-packages/
+
+# Logs
+*.log
+uvicorn.*
+
+# Resume backups
+ai实习生简历_backup*.docx
+ai实习生简历_压缩版.docx
+ai实习生简历_已更新.docx
